@@ -118,7 +118,7 @@ export const FOUNDERS = [
 ] as const;
 
 /** Developer credit in the footer. */
-export const CREDIT = { label: "Website by Rifad", url: "https://rifad.site" };
+export const CREDIT = { label: "Website by Muhammed Rifad KP", url: "https://www.rifad.site" };
 
 /**
  * Photos. Unsplash stock photos used as placeholders for the demo, stored in the project
